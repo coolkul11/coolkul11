@@ -1,6 +1,6 @@
 ## Hi Folks 👋
 
-- I am a 1st-year CS & Cybersecurity student at DSCE, Bangalore.
+- I am a CS & Cybersecurity student.
 - I am currently working on CP and getting into open source.
 - [Portfolio](https://coolkul11.github.io/CP-Portfolio/)
 
