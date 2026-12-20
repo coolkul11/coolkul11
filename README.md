@@ -4,7 +4,7 @@
 - I am currently working on CP and getting into open source.
 - [Portfolio](https://coolkul11.github.io/CP-Portfolio/)
   
-**Tech Stack:**
+**Languages:**
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" width="28" height="28"/>
